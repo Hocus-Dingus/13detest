@@ -82,6 +82,7 @@ h1, h2, h3, p { margin-top: 0; }
 .quantity-control strong { padding: 0 3px; font-size: 12px; text-align: center; }
 .site-footer { margin-top: 36px; text-align: center; }
 .site-footer a { color: var(--muted); font-size: 12px; text-decoration-color: #c9c1b4; text-underline-offset: 4px; }
+.link-button { padding: 5px; border: 0; color: var(--muted); background: transparent; font-size: 12px; text-decoration: underline; text-decoration-color: #c9c1b4; text-underline-offset: 4px; cursor: pointer; }
 .mobile-cart { position: fixed; z-index: 4; right: 14px; bottom: 14px; left: 14px; min-height: 56px; padding: 0 18px; border-radius: 16px; display: flex; align-items: center; justify-content: space-between; color: var(--white); background: var(--tomato); box-shadow: 0 6px 24px #29251f30; font-weight: 800; text-decoration: none; }
 .empty-state { margin: 26px 0; padding: 32px 18px; border: 1px solid var(--sand); border-radius: 18px; background: var(--white); text-align: center; }
 .empty-state h2 { margin-bottom: 7px; }
@@ -176,6 +177,7 @@ fieldset legend { margin-bottom: 8px; font-size: 13px; font-weight: 700; }
 .danger-section { border-color: #f0c9c2; }
 .danger-button { color: #842b21; border: 1px solid #e8bbb3; background: #fff; }
 .danger-button:hover { background: #fff0ed; }
+.restore-form { display: grid; justify-items: start; gap: 12px; }
 .security-note { margin: 16px 0 0; padding: 13px; border-radius: 12px; color: #554a3b; background: #fff4e8; font-size: 12px; line-height: 1.55; }
 .compact-empty { margin: 10px 0; padding: 20px; color: var(--muted); }
 .editor-section { border-color: #b6c8ad; }
